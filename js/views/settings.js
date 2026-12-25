@@ -50,7 +50,7 @@
       '<section class="card"><div class="card-head"><h3>Install on your phone</h3>' + (isStandalone() ? '<span class="chip st-completed">' + icon('check') + 'Installed</span>' : '') + '</div>' +
         (installPrompt ? '<button class="btn primary" data-install>' + icon('download') + 'Install app</button>' : '') +
         '<ol class="steps small"><li><b>iPhone (Safari):</b> open the app’s web address, tap <b>Share</b> → <b>Add to Home Screen</b>.</li>' +
-        '<li><b>Android (Chrome):</b> open the address, tap the <b>⋮</b> menu → <b>Install app</b> (or <b>Add to Home screen</b>).</li></ol>' +
+        '<li><b>Android (Chrome):</b> open the address, tap the <b>⋮</b> menu → <b>Install and create shortcut</b> (older versions: <b>Install app</b> or <b>Add to Home screen</b>), then choose <b>Install</b>.</li></ol>' +
         '<p class="small muted">Once installed it opens full-screen and works offline. Your data stays in this browser on this phone — export a backup now and then.</p></section>' +
 
       '<section class="card"><div class="card-head"><h3>Backup &amp; restore</h3><span class="small muted">' + kb + ' KB used</span></div>' +

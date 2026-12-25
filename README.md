@@ -25,7 +25,7 @@ The app has to be served over HTTPS for a phone to install it. The simplest free
 Then open that address on your phone:
 
 - **iPhone (Safari):** Share button → **Add to Home Screen**.
-- **Android (Chrome):** ⋮ menu → **Install app** (or **Add to Home screen**).
+- **Android (Chrome):** ⋮ menu → scroll to **Install and create shortcut** (older versions: **Install app** or **Add to Home screen**), then choose **Install**.
 
 It then opens full-screen like a normal app and works without a connection. **Data is stored per device and per browser.** To move it to another phone, use **Settings → Export JSON backup**, then **Import JSON backup** on the other device.
 
